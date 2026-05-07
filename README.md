@@ -206,5 +206,5 @@ syncsarthi/
 - [ ] Mobile app (React Native)
 
 ---
-
-Built with ❤️ — SyncSarthi © 2024
+# SyncSarthi
+# A product by SWS - SyncWithSiddharth 
