@@ -1,0 +1,15 @@
+{
+  "name": "syncsarthi",
+  "version": "1.0.0",
+  "description": "SyncSarthi – Manager of 3 Dimensions of Education",
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm start\"",
+    "seed": "cd server && node seed.js",
+    "start-server": "cd server && npm start",
+    "start-client": "cd client && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
